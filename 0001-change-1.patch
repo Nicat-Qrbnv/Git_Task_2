@@ -1,0 +1,26 @@
+From f46762b8a031ab2843407e75cbb91a2077f7cdc7 Mon Sep 17 00:00:00 2001
+From: Nijat Gurbanov <nijat_gurbanov@epam.com>
+Date: Sun, 26 Apr 2026 23:32:50 +0400
+Subject: [PATCH] change 1
+
+---
+ firstFile.txt | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/firstFile.txt b/firstFile.txt
+index 75e79bf..e5d44be 100644
+--- a/firstFile.txt
++++ b/firstFile.txt
+@@ -6,5 +6,5 @@ Magna aliqua ut enim.
+ Ad minim veniam quis.
+ Nostrud exercitation ullamco laboris.
+ Nisi ut aliquip ex ea.
+-Commodo consequat duis aute.
+-Irure dolor in reprehenderit.
+\ No newline at end of file
++Commodo consequat duis aute.11111
++Irure dolor in reprehenderit.1111
+\ No newline at end of file
+-- 
+2.45.1.windows.1
+
