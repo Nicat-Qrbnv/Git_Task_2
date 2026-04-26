@@ -1,6 +1,6 @@
 Lorem ipsum dolor sit amet.
-Consectetur adipiscing elit.
-Sed do eiusmod tempor.
+~Consectetur~ adipiscing elit.
+Sed ~do~ eiusmod tempor.
 Incididunt ut labore et dolore.
 Magna aliqua ut enim.
 Ad minim veniam quis.
